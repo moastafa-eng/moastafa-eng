@@ -14,11 +14,11 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 Backend developer using C# and the .NET ecosystem
-- 🌱 Recently learned: Clean Architecture, CQRS, Domain Events, and Docker
-- 🧠 Solid foundation in algorithms, OOP, and database management
-- ⚙️ Experienced with Git, GitHub, and real-life backend projects
-- 🚀 Always learning, building, and improving
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/about-me.svg" width="640" alt="About Mostafa: backend developer using C# and the .NET ecosystem; recently learned Clean Architecture, CQRS, Domain Events, and Docker; solid foundation in algorithms, OOP, and database management; experienced with Git, GitHub, and real-life backend projects; always learning, building, and improving." />
+
+</div>
 
 ## 🛠️ Tech Stack
 
@@ -63,21 +63,7 @@
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Clean%20Architecture-1F6FEB?style=flat-square" alt="Clean Architecture" />
-<img src="https://img.shields.io/badge/CQRS-8957E5?style=flat-square" alt="CQRS" />
-<img src="https://img.shields.io/badge/Domain%20Events-DB61A2?style=flat-square" alt="Domain Events" />
-<img src="https://img.shields.io/badge/SOLID%20%26%20Design%20Patterns-F78166?style=flat-square" alt="SOLID and Design Patterns" />
-<img src="https://img.shields.io/badge/Repository%20%26%20Unit%20of%20Work-D29922?style=flat-square" alt="Repository Pattern and Unit of Work" />
-<img src="https://img.shields.io/badge/Dependency%20Injection-3FB950?style=flat-square" alt="Dependency Injection" />
-<img src="https://img.shields.io/badge/RESTful%20APIs-0EA5E9?style=flat-square" alt="RESTful APIs" />
-<img src="https://img.shields.io/badge/Global%20Exception%20Handling-E5534B?style=flat-square" alt="Global Exception Handling" />
-<img src="https://img.shields.io/badge/Migrations-6E7681?style=flat-square" alt="Migrations" />
-<img src="https://img.shields.io/badge/Unit%20Testing-2EA043?style=flat-square" alt="Unit Testing" />
-<img src="https://img.shields.io/badge/Caching-DC382D?style=flat-square" alt="Caching" />
-<img src="https://img.shields.io/badge/Pagination%2C%20Filtering%20%26%20Sorting-A371F7?style=flat-square" alt="Pagination, Filtering and Sorting" />
-<img src="https://img.shields.io/badge/Rate%20Limiting-F0883E?style=flat-square" alt="Rate Limiting" />
-<img src="https://img.shields.io/badge/Background%20Jobs-E8602C?style=flat-square" alt="Background Jobs" />
-<img src="https://img.shields.io/badge/Algorithms%20%26%20LeetCode-FFA116?style=flat-square" alt="Algorithms and LeetCode" />
+<img src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/practices.svg" width="700" alt="Architecture and practices: Clean Architecture, CQRS, Domain Events, SOLID and Design Patterns, Repository Pattern and Unit of Work, Dependency Injection, RESTful APIs, Global Exception Handling, Migrations, Unit Testing, Caching, Pagination, Filtering and Sorting, Rate Limiting, Background Jobs, Algorithms and LeetCode" />
 
 </div>
 
