@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=210&section=header&text=Mostafa%20Fayez&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20Developer%20%7C%20.NET%20%26%20C%23&descSize=20&descAlignY=58" width="100%" alt="Mostafa Fayez, Backend Developer (.NET and C#)" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3a8a,100:512bd4&height=210&section=header&text=Mostafa%20Fayez&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20Developer%20-%20.NET%20and%20C%23&descSize=20&descAlignY=58" width="100%" alt="Mostafa Fayez, Backend Developer (.NET and C#)" />
 
-<a href="https://github.com/moastafa-eng"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=640&height=50&lines=Backend+Developer+with+.NET+%26+C%23;Clean+Architecture+%C2%B7+CQRS+%C2%B7+Domain+Events;REST+APIs+%C2%B7+SQL+Server+%C2%B7+Docker;Always+learning%2C+building%2C+and+improving" alt="Typing animation" /></a>
+<a href="https://github.com/moastafa-eng"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=640&height=50&lines=Backend+Developer+with+.NET+and+C%23;Clean+Architecture+%C2%B7+CQRS+%C2%B7+Domain+Events;REST+APIs+%C2%B7+SQL+Server+%C2%B7+Docker;Always+learning%2C+building%2C+and+improving" alt="Typing animation" /></a>
 
 <p>
 <a href="https://www.linkedin.com/in/mostafa-fayez-629833325"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -112,6 +112,6 @@
   <img width="100%" alt="Contribution snake animation" src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/output/github-snake-dark.svg" />
 </picture>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3a8a,100:512bd4&height=110&section=footer" width="100%" alt="" />
 
 </div>
