@@ -18,8 +18,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=moastafa-eng&show_icons=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=30363d" />
-<img height="170" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=moastafa-eng&layout=compact&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&border_color=30363d" />
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=moastafa-eng&show_icons=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353&border_color=30363d" />
+<img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=moastafa-eng&layout=compact&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&border_color=30363d" />
 
 <img src="https://streak-stats.demolab.com?user=moastafa-eng&background=0d1117&border=30363d&ring=39d353&fire=ff9f43&currStreakLabel=39d353&sideLabels=c9d1d9&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e" />
 
@@ -90,7 +90,7 @@ Pagination, Filtering & Sorting · Rate Limiting · Background Jobs (Hangfire)
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=moastafa-eng&theme=github_dark" />
 
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=moastafa-eng&theme=github_dark&utcOffset=2" />
+<img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=moastafa-eng&theme=github_dark&utcOffset=2" />
 
 </div>
 
