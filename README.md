@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3a8a,100:512bd4&height=210&section=header&text=Mostafa%20Fayez&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Backend%20Developer%20-%20.NET%20and%20C%23&descSize=20&descAlignY=58" width="100%" alt="Mostafa Fayez, Backend Developer (.NET and C#)" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3a8a,100:512bd4&height=220&section=header&text=Mostafa%20Fayez&fontSize=66&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20-%20.NET%20and%20C%23&descSize=28&descAlignY=64" width="100%" alt="Mostafa Fayez, Backend Developer (.NET and C#)" />
 
-<a href="https://github.com/moastafa-eng"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=640&height=50&lines=Backend+Developer+with+.NET+and+C%23;Clean+Architecture+%C2%B7+CQRS+%C2%B7+Domain+Events;REST+APIs+%C2%B7+SQL+Server+%C2%B7+Docker;Always+learning%2C+building%2C+and+improving" alt="Typing animation" /></a>
+<a href="https://github.com/moastafa-eng"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=480&height=50&lines=Backend+Developer+with+.NET+and+C%23;Clean+Architecture+%C2%B7+CQRS+%C2%B7+Domain+Events;REST+APIs+%C2%B7+SQL+Server+%C2%B7+Docker;Always+learning%2C+building%2C+and+improving" alt="Typing animation" /></a>
 
 <p>
 <a href="https://www.linkedin.com/in/mostafa-fayez-629833325"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -85,8 +85,8 @@
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats-fast.vercel.app/api?username=moastafa-eng&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img width="49%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=moastafa-eng&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img width="390" src="https://github-readme-stats-fast.vercel.app/api?username=moastafa-eng&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img width="390" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=moastafa-eng&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 <img width="98%" src="https://streak-stats.demolab.com?user=moastafa-eng&theme=tokyonight&hide_border=true" alt="Streak stats" />
 
@@ -96,9 +96,9 @@
 
 <div align="center">
 
-<a href="https://github.com/moastafa-eng/Online_Store.WebAPI"><img width="32%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=moastafa-eng&repo=Online_Store.WebAPI&theme=tokyonight&hide_border=true" alt="Online_Store.WebAPI" /></a>
-<a href="https://github.com/moastafa-eng/WebAPI_CleanArchitecture"><img width="32%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=moastafa-eng&repo=WebAPI_CleanArchitecture&theme=tokyonight&hide_border=true" alt="WebAPI_CleanArchitecture" /></a>
-<a href="https://github.com/moastafa-eng/LeetCode-ProblemSolving"><img width="32%" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=moastafa-eng&repo=LeetCode-ProblemSolving&theme=tokyonight&hide_border=true" alt="LeetCode-ProblemSolving" /></a>
+<a href="https://github.com/moastafa-eng/Online_Store.WebAPI"><img width="260" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=moastafa-eng&repo=Online_Store.WebAPI&theme=tokyonight&hide_border=true" alt="Online_Store.WebAPI" /></a>
+<a href="https://github.com/moastafa-eng/WebAPI_CleanArchitecture"><img width="260" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=moastafa-eng&repo=WebAPI_CleanArchitecture&theme=tokyonight&hide_border=true" alt="WebAPI_CleanArchitecture" /></a>
+<a href="https://github.com/moastafa-eng/LeetCode-ProblemSolving"><img width="260" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=moastafa-eng&repo=LeetCode-ProblemSolving&theme=tokyonight&hide_border=true" alt="LeetCode-ProblemSolving" /></a>
 
 </div>
 
