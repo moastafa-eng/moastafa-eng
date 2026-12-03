@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="184" viewBox="0 0 520 184" role="img" aria-label="Architecture and practices: Clean Architecture, CQRS, Domain Events, SOLID &amp; Design Patterns, Repository &amp; Unit of Work, Dependency Injection, RESTful APIs, Global Exception Handling, Migrations, Unit Testing, Caching, Pagination, Filtering &amp; Sorting, Rate Limiting, Background Jobs, Algorithms &amp; LeetCode">
+<defs><linearGradient id="fade" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.12" stop-color="#fff"/><stop offset="0.88" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><mask id="m"><rect width="520" height="184" fill="url(#fade)"/></mask></defs>
+<rect x="1" y="1" width="518" height="182" rx="14" fill="#0d1117" stroke="#30363d"/>
+<g mask="url(#m)">
+<g transform="translate(0,18)"><animateTransform attributeName="transform" type="translate" values="0 18;-1016 18" dur="28s" repeatCount="indefinite"/>
+<rect x="0" y="0" width="203" height="40" rx="20.0" fill="#1f6feb" fill-opacity="0.14" stroke="#1f6feb" stroke-opacity="0.9"/>
+<circle cx="20" cy="20.0" r="5" fill="#1f6feb"><animate attributeName="opacity" values="1;0.35;1" dur="2.0s" repeatCount="indefinite"/></circle>
+<text x="34" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="151.2" lengthAdjust="spacingAndGlyphs">Clean Architecture</text>
+<rect x="215" y="0" width="85" height="40" rx="20.0" fill="#8957e5" fill-opacity="0.14" stroke="#8957e5" stroke-opacity="0.9"/>
+<circle cx="235" cy="20.0" r="5" fill="#8957e5"><animate attributeName="opacity" values="1;0.35;1" dur="2.3s" repeatCount="indefinite"/></circle>
+<text x="249" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="33.6" lengthAdjust="spacingAndGlyphs">CQRS</text>
+<rect x="312" y="0" width="161" height="40" rx="20.0" fill="#db61a2" fill-opacity="0.14" stroke="#db61a2" stroke-opacity="0.9"/>
+<circle cx="332" cy="20.0" r="5" fill="#db61a2"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="346" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="109.2" lengthAdjust="spacingAndGlyphs">Domain Events</text>
+<rect x="485" y="0" width="245" height="40" rx="20.0" fill="#f78166" fill-opacity="0.14" stroke="#f78166" stroke-opacity="0.9"/>
+<circle cx="505" cy="20.0" r="5" fill="#f78166"><animate attributeName="opacity" values="1;0.35;1" dur="2.9s" repeatCount="indefinite"/></circle>
+<text x="519" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="193.2" lengthAdjust="spacingAndGlyphs">SOLID &amp; Design Patterns</text>
+<rect x="742" y="0" width="262" height="40" rx="20.0" fill="#d29922" fill-opacity="0.14" stroke="#d29922" stroke-opacity="0.9"/>
+<circle cx="762" cy="20.0" r="5" fill="#d29922"><animate attributeName="opacity" values="1;0.35;1" dur="3.2s" repeatCount="indefinite"/></circle>
+<text x="776" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="210.0" lengthAdjust="spacingAndGlyphs">Repository &amp; Unit of Work</text>
+<rect x="1016" y="0" width="203" height="40" rx="20.0" fill="#1f6feb" fill-opacity="0.14" stroke="#1f6feb" stroke-opacity="0.9"/>
+<circle cx="1036" cy="20.0" r="5" fill="#1f6feb"><animate attributeName="opacity" values="1;0.35;1" dur="2.0s" repeatCount="indefinite"/></circle>
+<text x="1050" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="151.2" lengthAdjust="spacingAndGlyphs">Clean Architecture</text>
+<rect x="1231" y="0" width="85" height="40" rx="20.0" fill="#8957e5" fill-opacity="0.14" stroke="#8957e5" stroke-opacity="0.9"/>
+<circle cx="1251" cy="20.0" r="5" fill="#8957e5"><animate attributeName="opacity" values="1;0.35;1" dur="2.3s" repeatCount="indefinite"/></circle>
+<text x="1265" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="33.6" lengthAdjust="spacingAndGlyphs">CQRS</text>
+<rect x="1328" y="0" width="161" height="40" rx="20.0" fill="#db61a2" fill-opacity="0.14" stroke="#db61a2" stroke-opacity="0.9"/>
+<circle cx="1348" cy="20.0" r="5" fill="#db61a2"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="1362" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="109.2" lengthAdjust="spacingAndGlyphs">Domain Events</text>
+<rect x="1501" y="0" width="245" height="40" rx="20.0" fill="#f78166" fill-opacity="0.14" stroke="#f78166" stroke-opacity="0.9"/>
+<circle cx="1521" cy="20.0" r="5" fill="#f78166"><animate attributeName="opacity" values="1;0.35;1" dur="2.9s" repeatCount="indefinite"/></circle>
+<text x="1535" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="193.2" lengthAdjust="spacingAndGlyphs">SOLID &amp; Design Patterns</text>
+<rect x="1758" y="0" width="262" height="40" rx="20.0" fill="#d29922" fill-opacity="0.14" stroke="#d29922" stroke-opacity="0.9"/>
+<circle cx="1778" cy="20.0" r="5" fill="#d29922"><animate attributeName="opacity" values="1;0.35;1" dur="3.2s" repeatCount="indefinite"/></circle>
+<text x="1792" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="210.0" lengthAdjust="spacingAndGlyphs">Repository &amp; Unit of Work</text>
+<rect x="2032" y="0" width="203" height="40" rx="20.0" fill="#1f6feb" fill-opacity="0.14" stroke="#1f6feb" stroke-opacity="0.9"/>
+<circle cx="2052" cy="20.0" r="5" fill="#1f6feb"><animate attributeName="opacity" values="1;0.35;1" dur="2.0s" repeatCount="indefinite"/></circle>
+<text x="2066" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="151.2" lengthAdjust="spacingAndGlyphs">Clean Architecture</text>
+<rect x="2247" y="0" width="85" height="40" rx="20.0" fill="#8957e5" fill-opacity="0.14" stroke="#8957e5" stroke-opacity="0.9"/>
+<circle cx="2267" cy="20.0" r="5" fill="#8957e5"><animate attributeName="opacity" values="1;0.35;1" dur="2.3s" repeatCount="indefinite"/></circle>
+<text x="2281" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="33.6" lengthAdjust="spacingAndGlyphs">CQRS</text>
+<rect x="2344" y="0" width="161" height="40" rx="20.0" fill="#db61a2" fill-opacity="0.14" stroke="#db61a2" stroke-opacity="0.9"/>
+<circle cx="2364" cy="20.0" r="5" fill="#db61a2"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="2378" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="109.2" lengthAdjust="spacingAndGlyphs">Domain Events</text>
+<rect x="2517" y="0" width="245" height="40" rx="20.0" fill="#f78166" fill-opacity="0.14" stroke="#f78166" stroke-opacity="0.9"/>
+<circle cx="2537" cy="20.0" r="5" fill="#f78166"><animate attributeName="opacity" values="1;0.35;1" dur="2.9s" repeatCount="indefinite"/></circle>
+<text x="2551" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="193.2" lengthAdjust="spacingAndGlyphs">SOLID &amp; Design Patterns</text>
+<rect x="2774" y="0" width="262" height="40" rx="20.0" fill="#d29922" fill-opacity="0.14" stroke="#d29922" stroke-opacity="0.9"/>
+<circle cx="2794" cy="20.0" r="5" fill="#d29922"><animate attributeName="opacity" values="1;0.35;1" dur="3.2s" repeatCount="indefinite"/></circle>
+<text x="2808" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="210.0" lengthAdjust="spacingAndGlyphs">Repository &amp; Unit of Work</text>
+</g>
+<g transform="translate(-982,72)"><animateTransform attributeName="transform" type="translate" values="-982 72;0 72" dur="36s" repeatCount="indefinite"/>
+<rect x="0" y="0" width="220" height="40" rx="20.0" fill="#3fb950" fill-opacity="0.14" stroke="#3fb950" stroke-opacity="0.9"/>
+<circle cx="20" cy="20.0" r="5" fill="#3fb950"><animate attributeName="opacity" values="1;0.35;1" dur="2.0s" repeatCount="indefinite"/></circle>
+<text x="34" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="168.0" lengthAdjust="spacingAndGlyphs">Dependency Injection</text>
+<rect x="232" y="0" width="152" height="40" rx="20.0" fill="#0ea5e9" fill-opacity="0.14" stroke="#0ea5e9" stroke-opacity="0.9"/>
+<circle cx="252" cy="20.0" r="5" fill="#0ea5e9"><animate attributeName="opacity" values="1;0.35;1" dur="2.3s" repeatCount="indefinite"/></circle>
+<text x="266" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="100.8" lengthAdjust="spacingAndGlyphs">RESTful APIs</text>
+<rect x="396" y="0" width="262" height="40" rx="20.0" fill="#e5534b" fill-opacity="0.14" stroke="#e5534b" stroke-opacity="0.9"/>
+<circle cx="416" cy="20.0" r="5" fill="#e5534b"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="430" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="210.0" lengthAdjust="spacingAndGlyphs">Global Exception Handling</text>
+<rect x="670" y="0" width="136" height="40" rx="20.0" fill="#8b949e" fill-opacity="0.14" stroke="#8b949e" stroke-opacity="0.9"/>
+<circle cx="690" cy="20.0" r="5" fill="#8b949e"><animate attributeName="opacity" values="1;0.35;1" dur="2.9s" repeatCount="indefinite"/></circle>
+<text x="704" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="84.0" lengthAdjust="spacingAndGlyphs">Migrations</text>
+<rect x="818" y="0" width="152" height="40" rx="20.0" fill="#2ea043" fill-opacity="0.14" stroke="#2ea043" stroke-opacity="0.9"/>
+<circle cx="838" cy="20.0" r="5" fill="#2ea043"><animate attributeName="opacity" values="1;0.35;1" dur="3.2s" repeatCount="indefinite"/></circle>
+<text x="852" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="100.8" lengthAdjust="spacingAndGlyphs">Unit Testing</text>
+<rect x="982" y="0" width="220" height="40" rx="20.0" fill="#3fb950" fill-opacity="0.14" stroke="#3fb950" stroke-opacity="0.9"/>
+<circle cx="1002" cy="20.0" r="5" fill="#3fb950"><animate attributeName="opacity" values="1;0.35;1" dur="2.0s" repeatCount="indefinite"/></circle>
+<text x="1016" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="168.0" lengthAdjust="spacingAndGlyphs">Dependency Injection</text>
+<rect x="1214" y="0" width="152" height="40" rx="20.0" fill="#0ea5e9" fill-opacity="0.14" stroke="#0ea5e9" stroke-opacity="0.9"/>
+<circle cx="1234" cy="20.0" r="5" fill="#0ea5e9"><animate attributeName="opacity" values="1;0.35;1" dur="2.3s" repeatCount="indefinite"/></circle>
+<text x="1248" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="100.8" lengthAdjust="spacingAndGlyphs">RESTful APIs</text>
+<rect x="1378" y="0" width="262" height="40" rx="20.0" fill="#e5534b" fill-opacity="0.14" stroke="#e5534b" stroke-opacity="0.9"/>
+<circle cx="1398" cy="20.0" r="5" fill="#e5534b"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="1412" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="210.0" lengthAdjust="spacingAndGlyphs">Global Exception Handling</text>
+<rect x="1652" y="0" width="136" height="40" rx="20.0" fill="#8b949e" fill-opacity="0.14" stroke="#8b949e" stroke-opacity="0.9"/>
+<circle cx="1672" cy="20.0" r="5" fill="#8b949e"><animate attributeName="opacity" values="1;0.35;1" dur="2.9s" repeatCount="indefinite"/></circle>
+<text x="1686" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="84.0" lengthAdjust="spacingAndGlyphs">Migrations</text>
+<rect x="1800" y="0" width="152" height="40" rx="20.0" fill="#2ea043" fill-opacity="0.14" stroke="#2ea043" stroke-opacity="0.9"/>
+<circle cx="1820" cy="20.0" r="5" fill="#2ea043"><animate attributeName="opacity" values="1;0.35;1" dur="3.2s" repeatCount="indefinite"/></circle>
+<text x="1834" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="100.8" lengthAdjust="spacingAndGlyphs">Unit Testing</text>
+<rect x="1964" y="0" width="220" height="40" rx="20.0" fill="#3fb950" fill-opacity="0.14" stroke="#3fb950" stroke-opacity="0.9"/>
+<circle cx="1984" cy="20.0" r="5" fill="#3fb950"><animate attributeName="opacity" values="1;0.35;1" dur="2.0s" repeatCount="indefinite"/></circle>
+<text x="1998" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="168.0" lengthAdjust="spacingAndGlyphs">Dependency Injection</text>
+<rect x="2196" y="0" width="152" height="40" rx="20.0" fill="#0ea5e9" fill-opacity="0.14" stroke="#0ea5e9" stroke-opacity="0.9"/>
+<circle cx="2216" cy="20.0" r="5" fill="#0ea5e9"><animate attributeName="opacity" values="1;0.35;1" dur="2.3s" repeatCount="indefinite"/></circle>
+<text x="2230" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="100.8" lengthAdjust="spacingAndGlyphs">RESTful APIs</text>
+<rect x="2360" y="0" width="262" height="40" rx="20.0" fill="#e5534b" fill-opacity="0.14" stroke="#e5534b" stroke-opacity="0.9"/>
+<circle cx="2380" cy="20.0" r="5" fill="#e5534b"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="2394" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="210.0" lengthAdjust="spacingAndGlyphs">Global Exception Handling</text>
+<rect x="2634" y="0" width="136" height="40" rx="20.0" fill="#8b949e" fill-opacity="0.14" stroke="#8b949e" stroke-opacity="0.9"/>
+<circle cx="2654" cy="20.0" r="5" fill="#8b949e"><animate attributeName="opacity" values="1;0.35;1" dur="2.9s" repeatCount="indefinite"/></circle>
+<text x="2668" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="84.0" lengthAdjust="spacingAndGlyphs">Migrations</text>
+<rect x="2782" y="0" width="152" height="40" rx="20.0" fill="#2ea043" fill-opacity="0.14" stroke="#2ea043" stroke-opacity="0.9"/>
+<circle cx="2802" cy="20.0" r="5" fill="#2ea043"><animate attributeName="opacity" values="1;0.35;1" dur="3.2s" repeatCount="indefinite"/></circle>
+<text x="2816" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="100.8" lengthAdjust="spacingAndGlyphs">Unit Testing</text>
+</g>
+<g transform="translate(0,126)"><animateTransform attributeName="transform" type="translate" values="0 126;-1049 126" dur="32s" repeatCount="indefinite"/>
+<rect x="0" y="0" width="110" height="40" rx="20.0" fill="#dc382d" fill-opacity="0.14" stroke="#dc382d" stroke-opacity="0.9"/>
+<circle cx="20" cy="20.0" r="5" fill="#dc382d"><animate attributeName="opacity" values="1;0.35;1" dur="2.0s" repeatCount="indefinite"/></circle>
+<text x="34" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="58.8" lengthAdjust="spacingAndGlyphs">Caching</text>
+<rect x="122" y="0" width="312" height="40" rx="20.0" fill="#a371f7" fill-opacity="0.14" stroke="#a371f7" stroke-opacity="0.9"/>
+<circle cx="142" cy="20.0" r="5" fill="#a371f7"><animate attributeName="opacity" values="1;0.35;1" dur="2.3s" repeatCount="indefinite"/></circle>
+<text x="156" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="260.4" lengthAdjust="spacingAndGlyphs">Pagination, Filtering &amp; Sorting</text>
+<rect x="446" y="0" width="161" height="40" rx="20.0" fill="#f0883e" fill-opacity="0.14" stroke="#f0883e" stroke-opacity="0.9"/>
+<circle cx="466" cy="20.0" r="5" fill="#f0883e"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="480" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="109.2" lengthAdjust="spacingAndGlyphs">Rate Limiting</text>
+<rect x="619" y="0" width="178" height="40" rx="20.0" fill="#e8602c" fill-opacity="0.14" stroke="#e8602c" stroke-opacity="0.9"/>
+<circle cx="639" cy="20.0" r="5" fill="#e8602c"><animate attributeName="opacity" values="1;0.35;1" dur="2.9s" repeatCount="indefinite"/></circle>
+<text x="653" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="126.0" lengthAdjust="spacingAndGlyphs">Background Jobs</text>
+<rect x="809" y="0" width="228" height="40" rx="20.0" fill="#ffa116" fill-opacity="0.14" stroke="#ffa116" stroke-opacity="0.9"/>
+<circle cx="829" cy="20.0" r="5" fill="#ffa116"><animate attributeName="opacity" values="1;0.35;1" dur="3.2s" repeatCount="indefinite"/></circle>
+<text x="843" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="176.4" lengthAdjust="spacingAndGlyphs">Algorithms &amp; LeetCode</text>
+<rect x="1049" y="0" width="110" height="40" rx="20.0" fill="#dc382d" fill-opacity="0.14" stroke="#dc382d" stroke-opacity="0.9"/>
+<circle cx="1069" cy="20.0" r="5" fill="#dc382d"><animate attributeName="opacity" values="1;0.35;1" dur="2.0s" repeatCount="indefinite"/></circle>
+<text x="1083" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="58.8" lengthAdjust="spacingAndGlyphs">Caching</text>
+<rect x="1171" y="0" width="312" height="40" rx="20.0" fill="#a371f7" fill-opacity="0.14" stroke="#a371f7" stroke-opacity="0.9"/>
+<circle cx="1191" cy="20.0" r="5" fill="#a371f7"><animate attributeName="opacity" values="1;0.35;1" dur="2.3s" repeatCount="indefinite"/></circle>
+<text x="1205" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="260.4" lengthAdjust="spacingAndGlyphs">Pagination, Filtering &amp; Sorting</text>
+<rect x="1495" y="0" width="161" height="40" rx="20.0" fill="#f0883e" fill-opacity="0.14" stroke="#f0883e" stroke-opacity="0.9"/>
+<circle cx="1515" cy="20.0" r="5" fill="#f0883e"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="1529" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="109.2" lengthAdjust="spacingAndGlyphs">Rate Limiting</text>
+<rect x="1668" y="0" width="178" height="40" rx="20.0" fill="#e8602c" fill-opacity="0.14" stroke="#e8602c" stroke-opacity="0.9"/>
+<circle cx="1688" cy="20.0" r="5" fill="#e8602c"><animate attributeName="opacity" values="1;0.35;1" dur="2.9s" repeatCount="indefinite"/></circle>
+<text x="1702" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="126.0" lengthAdjust="spacingAndGlyphs">Background Jobs</text>
+<rect x="1858" y="0" width="228" height="40" rx="20.0" fill="#ffa116" fill-opacity="0.14" stroke="#ffa116" stroke-opacity="0.9"/>
+<circle cx="1878" cy="20.0" r="5" fill="#ffa116"><animate attributeName="opacity" values="1;0.35;1" dur="3.2s" repeatCount="indefinite"/></circle>
+<text x="1892" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="176.4" lengthAdjust="spacingAndGlyphs">Algorithms &amp; LeetCode</text>
+<rect x="2098" y="0" width="110" height="40" rx="20.0" fill="#dc382d" fill-opacity="0.14" stroke="#dc382d" stroke-opacity="0.9"/>
+<circle cx="2118" cy="20.0" r="5" fill="#dc382d"><animate attributeName="opacity" values="1;0.35;1" dur="2.0s" repeatCount="indefinite"/></circle>
+<text x="2132" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="58.8" lengthAdjust="spacingAndGlyphs">Caching</text>
+<rect x="2220" y="0" width="312" height="40" rx="20.0" fill="#a371f7" fill-opacity="0.14" stroke="#a371f7" stroke-opacity="0.9"/>
+<circle cx="2240" cy="20.0" r="5" fill="#a371f7"><animate attributeName="opacity" values="1;0.35;1" dur="2.3s" repeatCount="indefinite"/></circle>
+<text x="2254" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="260.4" lengthAdjust="spacingAndGlyphs">Pagination, Filtering &amp; Sorting</text>
+<rect x="2544" y="0" width="161" height="40" rx="20.0" fill="#f0883e" fill-opacity="0.14" stroke="#f0883e" stroke-opacity="0.9"/>
+<circle cx="2564" cy="20.0" r="5" fill="#f0883e"><animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/></circle>
+<text x="2578" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="109.2" lengthAdjust="spacingAndGlyphs">Rate Limiting</text>
+<rect x="2717" y="0" width="178" height="40" rx="20.0" fill="#e8602c" fill-opacity="0.14" stroke="#e8602c" stroke-opacity="0.9"/>
+<circle cx="2737" cy="20.0" r="5" fill="#e8602c"><animate attributeName="opacity" values="1;0.35;1" dur="2.9s" repeatCount="indefinite"/></circle>
+<text x="2751" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="126.0" lengthAdjust="spacingAndGlyphs">Background Jobs</text>
+<rect x="2907" y="0" width="228" height="40" rx="20.0" fill="#ffa116" fill-opacity="0.14" stroke="#ffa116" stroke-opacity="0.9"/>
+<circle cx="2927" cy="20.0" r="5" fill="#ffa116"><animate attributeName="opacity" values="1;0.35;1" dur="3.2s" repeatCount="indefinite"/></circle>
+<text x="2941" y="25.5" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="15" font-weight="600" fill="#e6edf3" textLength="176.4" lengthAdjust="spacingAndGlyphs">Algorithms &amp; LeetCode</text>
+</g>
+</g></svg>
