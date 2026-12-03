@@ -88,9 +88,9 @@ Pagination, Filtering & Sorting · Rate Limiting · Background Jobs (Hangfire)
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=moastafa-eng&theme=chartreuse_dark" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=moastafa-eng&theme=github_dark" />
 
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=moastafa-eng&theme=chartreuse_dark&utcOffset=2" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=moastafa-eng&theme=github_dark&utcOffset=2" />
 
 </div>
 
