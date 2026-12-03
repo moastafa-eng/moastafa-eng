@@ -63,10 +63,15 @@
 **Architecture & Practices**
 
 ```text
-Clean Architecture · CQRS · Domain Events · SOLID & Design Patterns
-Repository Pattern & Unit of Work · Dependency Injection · RESTful APIs
-Global Exception Handling · Migrations · Unit Testing · Caching
-Pagination, Filtering & Sorting · Rate Limiting · Background Jobs (Hangfire)
+Clean Architecture · CQRS
+Domain Events · SOLID & Design Patterns
+Repository Pattern & Unit of Work
+Dependency Injection · RESTful APIs
+Global Exception Handling · Migrations
+Unit Testing · Caching
+Pagination, Filtering & Sorting
+Rate Limiting
+Background Jobs (Hangfire)
 ```
 
 **Tools & Platforms**
