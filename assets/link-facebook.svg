@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="74" viewBox="0 0 300 74" role="img" aria-label="Facebook">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1877F2"/><stop offset="1" stop-color="#0f4fb0"/></linearGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="0.5" stop-color="#fff" stop-opacity="0.35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect x="2" y="2" width="296" height="70" rx="16"/></clipPath></defs>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="3.2s" repeatCount="indefinite"/>
+<rect x="2" y="2" width="296" height="70" rx="16" fill="url(#b)"/>
+<g clip-path="url(#c)"><rect x="-120" y="0" width="90" height="74" fill="url(#sh)" transform="skewX(-20)"><animate attributeName="x" values="-120;360" dur="3.6s" begin="1.2s" repeatCount="indefinite"/></rect></g>
+<circle cx="40" cy="37" r="24" fill="#fff" fill-opacity="0.2"><animate attributeName="r" values="24;27;24" dur="2.4s" repeatCount="indefinite"/></circle>
+<g transform="translate(29 26) scale(0.9)"><path fill="#fff" d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></g>
+<text x="78" y="34" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="700" font-size="22" fill="#fff">Facebook</text>
+<text x="78" y="55" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" fill="#fff" fill-opacity="0.85">Follow me</text>
+<path d="M258 30l8 7-8 7" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><animate attributeName="opacity" values="0.4;1;0.4" dur="1.6s" repeatCount="indefinite"/></path>
+</g></svg>
