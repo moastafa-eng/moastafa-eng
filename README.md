@@ -1,13 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3a8a,100:512bd4&height=220&section=header&text=Mostafa%20Fayez&fontSize=66&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20-%20.NET%20and%20C%23&descSize=28&descAlignY=64" width="100%" alt="Mostafa Fayez, Backend Developer (.NET and C#)" />
-
-<a href="https://github.com/moastafa-eng"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=480&height=50&lines=Backend+Developer+with+.NET+and+C%23;Clean+Architecture+%C2%B7+CQRS+%C2%B7+Domain+Events;REST+APIs+%C2%B7+SQL+Server+%C2%B7+Docker;Always+learning%2C+building%2C+and+improving" alt="Typing animation" /></a>
+<img src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/header.svg" width="100%" alt="Mostafa Fayez, Backend Developer (.NET and C#)" />
 
 <p>
-<a href="https://www.linkedin.com/in/mostafa-fayez-629833325"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://www.facebook.com/share/1EAXP7v5MG/"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-<a href="mailto:mostafa.14amp@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/mostafa-fayez-629833325"><img src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/link-linkedin.svg" width="240" alt="LinkedIn" /></a>
+<a href="https://www.facebook.com/share/1EAXP7v5MG/"><img src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/link-facebook.svg" width="240" alt="Facebook" /></a>
+<a href="mailto:mostafa.14amp@gmail.com"><img src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/link-gmail.svg" width="240" alt="Email" /></a>
 </p>
 
 </div>
@@ -16,9 +14,11 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/about-me.svg" width="640" alt="About Mostafa: backend developer using C# and the .NET ecosystem; recently learned Clean Architecture, CQRS, Domain Events, and Docker; solid foundation in algorithms, OOP, and database management; experienced with Git, GitHub, and real-life backend projects; always learning, building, and improving." />
+<img src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/about-me.svg" width="640" alt="About Mostafa: backend developer building with C# and .NET. Clean Architecture, CQRS and Domain Events. Strong in algorithms, OOP and SQL Server. APIs with EF Core, JWT, Docker and CI/CD. Always learning, building and improving." />
 
 </div>
+
+<div align="center"><img src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/divider.svg" width="100%" alt="" /></div>
 
 ## 🛠️ Tech Stack
 
@@ -67,16 +67,26 @@
 
 </div>
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/flow.svg" width="820" alt="How a request flows through my APIs: API, Application, Domain, Infrastructure" />
+
+</div>
+
+<div align="center"><img src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/divider.svg" width="100%" alt="" /></div>
+
 ## 📊 GitHub Stats
 
 <div align="center">
 
 <img width="390" src="https://github-readme-stats-fast.vercel.app/api?username=moastafa-eng&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img width="390" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=moastafa-eng&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img width="390" src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/languages.svg" alt="Languages I use: C# first, then SQL, C++, JavaScript, HTML and CSS (hand-picked, not measured)" />
 
 <img width="98%" src="https://streak-stats.demolab.com?user=moastafa-eng&theme=tokyonight&hide_border=true" alt="Streak stats" />
 
 </div>
+
+<div align="center"><img src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/divider.svg" width="100%" alt="" /></div>
 
 ## 📌 Pinned Projects
 
@@ -87,6 +97,8 @@
 <a href="https://github.com/moastafa-eng/LeetCode-ProblemSolving"><img width="260" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=moastafa-eng&repo=LeetCode-ProblemSolving&theme=tokyonight&hide_border=true" alt="LeetCode-ProblemSolving" /></a>
 
 </div>
+
+<div align="center"><img src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/divider.svg" width="100%" alt="" /></div>
 
 ## 🐍 Contribution Snake
 
