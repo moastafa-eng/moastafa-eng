@@ -265,7 +265,32 @@ def burst_cell(c, r):
 bursts = [burst_cell(c, r) for (c, r) in sorted(captured_at)]
 
 # ---- the knight -------------------------------------------------------------
-KNIGHT = (
+# He is built from a photo of a real gold knight: assets/knight.svg wraps the
+# piece (a PNG) cut out of its black background (transparent edges, slightly
+# brightened). If the file is ever missing, the drawn knight below is used.
+KNIGHT_H = 35.6   # own units, plinth bottom at PLINTH_BOTTOM, so ~36px on screen
+KNIGHT_PNG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "knight.svg")
+
+
+def photo_knight():
+    txt = open(KNIGHT_PNG, encoding="utf-8").read()
+    vb = re.search(r'viewBox="0 0 (\d+) (\d+)"', txt)
+    pw, ph = int(vb.group(1)), int(vb.group(2))
+    uri = re.search(r'href="(data:image/png;base64,[^"]+)"', txt).group(1)
+    h = KNIGHT_H
+    w = h * pw / float(ph)
+    return (
+        '<g class="k" style="filter:drop-shadow(0 0 3px rgba(255,215,106,0.6))" '
+        'transform="translate(0,%.2f) scale(%.2f)">' % (DY, SCALE) +
+        '<ellipse cx="0" cy="%.2f" rx="%.1f" ry="2" fill="#000" opacity="0.5"/>'
+        % (PLINTH_BOTTOM - 0.8, w * 0.5) +
+        '<image href="%s" x="%.2f" y="%.2f" width="%.2f" height="%.2f"/>'
+        % (uri, -w / 2.0, PLINTH_BOTTOM - h, w, h) +
+        '</g>'
+    )
+
+
+DRAWN_KNIGHT = (
     '<g class="k" style="filter:drop-shadow(0 0 3px rgba(255,215,106,0.75))" '
     'transform="translate(0,%.2f) scale(%.2f)">' % (DY, SCALE) +
     '<ellipse cx="0" cy="17.4" rx="12" ry="2.8" fill="#000" opacity="0.5"/>'
@@ -295,6 +320,12 @@ KNIGHT = (
     '<path d="M-10.4,15.6 L10.4,15.6" stroke="#c9a227" stroke-width="1.1" opacity="0.85"/>'
     '</g>'
 )
+
+
+try:
+    KNIGHT = photo_knight()
+except OSError:
+    KNIGHT = DRAWN_KNIGHT
 
 svg = (
     '<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" '
