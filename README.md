@@ -89,10 +89,10 @@
 
 <div align="center">
 
-<img align="top" width="390" src="https://github-readme-stats-fast.vercel.app/api?username=moastafa-eng&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=b392f0&text_color=c9d1d9&ring_color=8957e5&custom_title=Mostafa%27s%20GitHub%20Stats&card_width=390" alt="GitHub stats" />
+<img align="top" width="390" src="https://github-readme-stats-fast.vercel.app/api?username=moastafa-eng&show_icons=true&border_color=30363d&border_radius=14&bg_color=0d1117&title_color=58a6ff&icon_color=b392f0&text_color=c9d1d9&ring_color=8957e5&custom_title=Mostafa%27s%20GitHub%20Stats&card_width=390" alt="GitHub stats" />
 <img align="top" width="390" src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/languages-card.svg" alt="Languages I use: C# first, then SQL, C++, JavaScript, HTML and CSS (hand-picked, not measured)" />
 
-<img width="98%" src="https://streak-stats.demolab.com?user=moastafa-eng&hide_border=true&background=0D1117&ring=8957E5&fire=F778BA&currStreakNum=58A6FF&sideNums=58A6FF&currStreakLabel=B392F0&sideLabels=B392F0&dates=8B949E&stroke=30363D" alt="Streak stats" />
+<img width="98%" src="https://streak-stats.demolab.com?user=moastafa-eng&border=30363D&border_radius=14&background=0D1117&ring=8957E5&fire=F778BA&currStreakNum=58A6FF&sideNums=58A6FF&currStreakLabel=B392F0&sideLabels=B392F0&dates=8B949E&stroke=30363D" alt="Streak stats" />
 
 </div>
 
