@@ -110,11 +110,11 @@
 
 <div align="center"><img src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/divider.svg" width="100%" alt="" /></div>
 
-## ♞ Contribution Knight
+## ♛ Contribution Queen
 
 <div align="center">
 
-<img width="100%" alt="Contribution graph where a wooden chess knight moves across the squares and hides them" src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/output/github-chess-dark.svg" />
+<img width="100%" alt="Contribution graph where a wooden chess queen moves in straight chess lines across the squares and captures them, from his lightest day to his heaviest" src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/output/github-chess-dark.svg" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3a8a,100:512bd4&height=110&section=footer" width="100%" alt="" />
 
