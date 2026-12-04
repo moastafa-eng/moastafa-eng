@@ -62,7 +62,11 @@ PAL = ["#161b22", "#01311f", "#034525", "#2ea043", "#56d364"]
 BG = "#0d1117"
 GOLD = "#ffd76a"
 
+# the piece is drawn in its own units; the plinth bottom sits at y=18.8
+SCALE = 0.40          # body ~35 units tall -> ~14px, a touch over the 12px square
+PLINTH_BOTTOM = 18.8
 STEP, SIZE, PADX, PADY = 16, 12, 24, 30
+DY = SIZE / 2.0 - PLINTH_BOTTOM * SCALE   # keeps the base on the square's bottom edge
 W = PADX * 2 + ncols * STEP - (STEP - SIZE)
 H = PADY * 2 + 7 * STEP - (STEP - SIZE)
 
@@ -193,11 +197,11 @@ first_stop = True
 for (x, y, tt, cell) in pts:
     # the scale lives in every keyframe: an animated CSS transform replaces the
     # transform attribute, so a scale only on the attribute is never applied
-    css.append("%s%%{transform:translate(%.1fpx,%.1fpx) scale(0.28)}"
-               % (0 if first_stop else pct(tt), x, y - 0.3))
+    css.append("%s%%{transform:translate(%.1fpx,%.2fpx) scale(%.2f)}"
+               % (0 if first_stop else pct(tt), x, y + DY, SCALE))
     first_stop = False
-css.append("100%%{transform:translate(%.1fpx,%.1fpx) scale(0.28)}}"
-           % (pts[-1][0], pts[-1][1] - 0.3))
+css.append("100%%{transform:translate(%.1fpx,%.2fpx) scale(%.2f)}}"
+           % (pts[-1][0], pts[-1][1] + DY, SCALE))
 css.append(".k{animation:kmove %.2fs linear infinite}" % total)
 
 rects = []
@@ -262,7 +266,8 @@ bursts = [burst_cell(c, r) for (c, r) in sorted(captured_at)]
 
 # ---- the knight -------------------------------------------------------------
 KNIGHT = (
-    '<g class="k" style="filter:drop-shadow(0 0 3px rgba(255,215,106,0.75))" transform="translate(0,-0.3) scale(0.28)">'
+    '<g class="k" style="filter:drop-shadow(0 0 3px rgba(255,215,106,0.75))" '
+    'transform="translate(0,%.2f) scale(%.2f)">' % (DY, SCALE) +
     '<ellipse cx="0" cy="17.4" rx="12" ry="2.8" fill="#000" opacity="0.5"/>'
     # head and neck, facing left
     '<path d="M-10.6,-0.6 '
