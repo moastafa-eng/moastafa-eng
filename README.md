@@ -79,8 +79,8 @@
 
 <div align="center">
 
-<img width="390" src="https://github-readme-stats-fast.vercel.app/api?username=moastafa-eng&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img width="390" src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/languages.svg" alt="Languages I use: C# first, then SQL, C++, JavaScript, HTML and CSS (hand-picked, not measured)" />
+<img align="top" width="390" src="https://github-readme-stats-fast.vercel.app/api?username=moastafa-eng&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img align="top" width="390" src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/languages.svg" alt="Languages I use: C# first, then SQL, C++, JavaScript, HTML and CSS (hand-picked, not measured)" />
 
 <img width="98%" src="https://streak-stats.demolab.com?user=moastafa-eng&theme=tokyonight&hide_border=true" alt="Streak stats" />
 
