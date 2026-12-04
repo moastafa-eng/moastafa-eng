@@ -75,14 +75,24 @@
 
 <div align="center"><img src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/divider.svg" width="100%" alt="" /></div>
 
+## ♟️ Beyond the Code
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/chess.svg" width="100%" alt="Chess player. Think ahead, stay patient, play the long game. An animated knight hops across a chessboard." />
+
+</div>
+
+<div align="center"><img src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/divider.svg" width="100%" alt="" /></div>
+
 ## 📊 GitHub Stats
 
 <div align="center">
 
-<img align="top" width="390" src="https://github-readme-stats-fast.vercel.app/api?username=moastafa-eng&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img align="top" width="390" src="https://github-readme-stats-fast.vercel.app/api?username=moastafa-eng&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=b392f0&text_color=c9d1d9&ring_color=8957e5&custom_title=Mostafa%27s%20GitHub%20Stats&card_width=390" alt="GitHub stats" />
 <img align="top" width="390" src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/languages-card.svg" alt="Languages I use: C# first, then SQL, C++, JavaScript, HTML and CSS (hand-picked, not measured)" />
 
-<img width="98%" src="https://streak-stats.demolab.com?user=moastafa-eng&theme=tokyonight&hide_border=true" alt="Streak stats" />
+<img width="98%" src="https://streak-stats.demolab.com?user=moastafa-eng&hide_border=true&background=0D1117&ring=8957E5&fire=F778BA&currStreakNum=58A6FF&sideNums=58A6FF&currStreakLabel=B392F0&sideLabels=B392F0&dates=8B949E&stroke=30363D" alt="Streak stats" />
 
 </div>
 
@@ -92,9 +102,9 @@
 
 <div align="center">
 
-<a href="https://github.com/moastafa-eng/Online_Store.WebAPI"><img width="260" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=moastafa-eng&repo=Online_Store.WebAPI&theme=tokyonight&hide_border=true" alt="Online_Store.WebAPI" /></a>
-<a href="https://github.com/moastafa-eng/WebAPI_CleanArchitecture"><img width="260" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=moastafa-eng&repo=WebAPI_CleanArchitecture&theme=tokyonight&hide_border=true" alt="WebAPI_CleanArchitecture" /></a>
-<a href="https://github.com/moastafa-eng/LeetCode-ProblemSolving"><img width="260" src="https://github-readme-stats-fast.vercel.app/api/pin/?username=moastafa-eng&repo=LeetCode-ProblemSolving&theme=tokyonight&hide_border=true" alt="LeetCode-ProblemSolving" /></a>
+<a href="https://github.com/moastafa-eng/Online_Store.WebAPI"><img width="290" src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/project-1.svg" alt="Online_Store.WebAPI" /></a>
+<a href="https://github.com/moastafa-eng/WebAPI_CleanArchitecture"><img width="290" src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/project-2.svg" alt="WebAPI_CleanArchitecture" /></a>
+<a href="https://github.com/moastafa-eng/LeetCode-ProblemSolving"><img width="290" src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/main/assets/project-3.svg" alt="LeetCode-ProblemSolving" /></a>
 
 </div>
 
