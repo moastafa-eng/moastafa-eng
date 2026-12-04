@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
-"""Contribution Queen.
+"""Contribution Knight.
 
-Draws his real GitHub contribution graph and puts a wooden chess queen on it.
-She travels the board in legal queen moves (rank, file or diagonal, any
-distance; two straight legs when one will not do) and captures the squares as
-she lands on them. She eats them from his lightest contribution day to his
-heaviest, so his biggest day is the last square standing.
+Draws his real GitHub contribution graph and puts a golden chess knight on it.
+He travels the board on the same tour as before (straight chess lines, two
+legs when one will not do) and captures the squares as he lands on them, each
+take flaring in a small gold burst as the square empties. He eats them from
+his lightest contribution day to his heaviest, so his biggest day is the last
+square standing.
 
 Usage: chess_eater.py USER OUT_DIR [contributions.html]
 """
+import math
 import os
 import re
 import sys
@@ -65,11 +67,13 @@ W = PADX * 2 + ncols * STEP - (STEP - SIZE)
 H = PADY * 2 + 7 * STEP - (STEP - SIZE)
 
 SPEED = 232.0   # px per second, constant for every leg
-DWELL = 0.09    # pause on the square she just took
+DWELL = 0.09    # pause on the square he just took
 FLASH = 0.24    # how long the taken square glows gold
-LAST_DWELL = 1.15   # she holds the board's heaviest day a beat longer
+BURST = 0.34    # how long the take effect flares and fades
+LAST_DWELL = 1.15   # he holds the board's heaviest day a beat longer
 LAST_FLASH = 1.35
-HOLD = 1.6      # quiet beat after she leaves the board
+LAST_BURST = 0.60
+HOLD = 1.6      # quiet beat after he leaves the board
 START_X = PADX - 3 * STEP
 
 
@@ -82,7 +86,7 @@ def on_board(c, r):
 
 
 def legs(a, b):
-    """Straight legs for a queen from a to b: one if aligned, else two."""
+    """Straight legs from a to b: one if aligned, else two."""
     (c1, r1), (c2, r2) = a, b
     if c1 == c2 or r1 == r2 or abs(c2 - c1) == abs(r2 - r1):
         return [a, b]
@@ -161,12 +165,12 @@ for cell in order:
             prev_xy = (x, y)
         pos = cell
     x, y = center(*cell)
-    pts.append((x, y, t, cell))          # she lands and takes the square
+    pts.append((x, y, t, cell))          # he lands and takes the square
     t += LAST_DWELL if cell == order[-1] else DWELL
     pts.append((x, y, t, None))          # and holds it a beat
     prev_xy = (x, y)
 
-# leave the board along her own rank
+# leave the board along his own rank
 lx, ly = center(*order[-1])
 outx = PADX + ncols * STEP + 3 * STEP
 t += abs(outx - lx) / SPEED
@@ -184,13 +188,17 @@ for (x, y, tt, cell) in pts:
         captured_at[cell] = tt
 
 # ---- CSS ------------------------------------------------------------------
-css = ["@keyframes qmove{"]
+css = ["@keyframes kmove{"]
 first_stop = True
 for (x, y, tt, cell) in pts:
-    css.append("%s%%{transform:translate(%.1fpx,%.1fpx)}" % (0 if first_stop else pct(tt), x, y))
+    # the scale lives in every keyframe: an animated CSS transform replaces the
+    # transform attribute, so a scale only on the attribute is never applied
+    css.append("%s%%{transform:translate(%.1fpx,%.1fpx) scale(0.28)}"
+               % (0 if first_stop else pct(tt), x, y - 0.3))
     first_stop = False
-css.append("100%%{transform:translate(%.1fpx,%.1fpx)}}" % (pts[-1][0], pts[-1][1]))
-css.append(".q{animation:qmove %.2fs linear infinite}" % total)
+css.append("100%%{transform:translate(%.1fpx,%.1fpx) scale(0.28)}}"
+           % (pts[-1][0], pts[-1][1] - 0.3))
+css.append(".k{animation:kmove %.2fs linear infinite}" % total)
 
 rects = []
 for (c, r) in sorted(cells, key=lambda k: (k[0], k[1])):
@@ -211,28 +219,70 @@ for (c, r) in sorted(cells, key=lambda k: (k[0], k[1])):
     else:
         rects.append(base + "/>")
 
-# ---- the queen ------------------------------------------------------------
-QUEEN = (
-    '<g class="q" style="filter:drop-shadow(0 0 3px rgba(255,215,106,0.75))" transform="translate(0,-0.3) scale(0.28)">'
+# ---- the take effect: a gold burst that flares and fades --------------------
+def burst_cell(c, r):
+    cx, cy = center(c, r)
+    last = (c, r) == order[-1]
+    dur = LAST_BURST if last else BURST
+    tt = captured_at[(c, r)]
+    a = pct(tt)
+    mid = pct(tt + min(0.07, dur * 0.25))
+    if mid <= a:
+        mid = round(a + 0.01, 3)
+    b = pct(tt + dur)
+    if b <= mid:
+        b = round(mid + 0.01, 3)
+    peak = 2.7 if last else 2.1
+    css.append(
+        "@keyframes b%d_%d{0%%,%s%%{opacity:0;transform:scale(.3)}"
+        "%s%%{opacity:1;transform:scale(1)}"
+        "%s%%,100%%{opacity:0;transform:scale(%s)}}"
+        % (c, r, a, mid, b, peak)
+    )
+    css.append(".b%d_%d{opacity:0;animation:b%d_%d %.2fs linear infinite}"
+               % (c, r, c, r, total))
+    spokes = []
+    for k in range(8):
+        ang = math.radians(k * 45 + 22.5)
+        x1, y1 = 2.4 * math.cos(ang), 2.4 * math.sin(ang)
+        x2, y2 = 6.8 * math.cos(ang), 6.8 * math.sin(ang)
+        spokes.append(
+            '<line x1="%.2f" y1="%.2f" x2="%.2f" y2="%.2f"/>' % (x1, y1, x2, y2)
+        )
+    return (
+        '<g transform="translate(%.1f,%.1f)"><g class="b%d_%d">'
+        '<g stroke="%s" stroke-width="1.3" stroke-linecap="round">%s</g>'
+        '<circle r="4.6" fill="none" stroke="%s" stroke-width="1.2"/>'
+        '<circle r="1.8" fill="%s"/>'
+        '</g></g>'
+    ) % (cx, cy, c, r, GOLD, "".join(spokes), GOLD, GOLD)
+
+
+bursts = [burst_cell(c, r) for (c, r) in sorted(captured_at)]
+
+# ---- the knight -------------------------------------------------------------
+KNIGHT = (
+    '<g class="k" style="filter:drop-shadow(0 0 3px rgba(255,215,106,0.75))" transform="translate(0,-0.3) scale(0.28)">'
     '<ellipse cx="0" cy="17.4" rx="12" ry="2.8" fill="#000" opacity="0.5"/>'
-    # crown: five spikes with balls on the tips
-    '<path d="M-9.6,-9.0 L-11.6,-14.6 L-6.9,-11.2 L-4.7,-15.8 L-2.3,-11.2 L0,-16.6 '
-    'L2.3,-11.2 L4.7,-15.8 L6.9,-11.2 L11.6,-14.6 L9.6,-9.0 Z" '
+    # head and neck, facing left
+    '<path d="M-10.6,-0.6 '
+    'C-11.4,-2.4 -10.9,-4.2 -9.4,-5.0 '
+    'C-7.4,-7.4 -5.9,-9.6 -4.9,-12.0 '
+    'L-6.2,-16.0 L-3.2,-13.2 L-1.4,-16.4 '
+    'C-0.2,-13.6 0.8,-12.2 2.0,-11.0 '
+    'C6.6,-8.8 9.6,-4.4 10.3,0.8 '
+    'C10.8,4.6 9.9,8.2 8.3,10.6 '
+    'L-4.6,10.6 '
+    'C-3.2,7.4 -3.0,5.4 -4.0,3.0 '
+    'C-5.2,1.4 -7.0,0.6 -8.5,0.0 Z" '
     'fill="#f3e3c3" stroke="#3b2412" stroke-width="1.9" stroke-linejoin="round"/>'
-    '<g fill="#f8ecd2" stroke="#3b2412" stroke-width="1.5">'
-    '<circle cx="-11.6" cy="-15.4" r="2.1"/><circle cx="-4.7" cy="-16.6" r="2.1"/>'
-    '<circle cx="0" cy="-17.4" r="2.3"/><circle cx="4.7" cy="-16.6" r="2.1"/>'
-    '<circle cx="11.6" cy="-15.4" r="2.1"/></g>'
-    # crown cup
-    '<path d="M-9.4,-9.2 C-8.0,-6.6 -6.2,-4.6 -5.0,-2.6 L5.0,-2.6 C6.2,-4.6 8.0,-6.6 9.4,-9.2 Z" '
-    'fill="#f3e3c3" stroke="#3b2412" stroke-width="1.9" stroke-linejoin="round"/>'
-    # collar
-    '<path d="M-6.4,-2.8 L6.4,-2.8 L5.2,1.2 L-5.2,1.2 Z" fill="#f8ecd2" '
-    'stroke="#3b2412" stroke-width="1.9" stroke-linejoin="round"/>'
-    # body
-    '<path d="M-5.0,1.0 C-4.2,4.6 -5.4,8.2 -7.0,11.4 L7.0,11.4 C5.4,8.2 4.2,4.6 5.0,1.0 Z" '
-    'fill="#f3e3c3" stroke="#3b2412" stroke-width="1.9" stroke-linejoin="round"/>'
-    # plinth
+    # mane in gold along the back of the neck
+    '<path d="M2.2,-10.4 C6.4,-8.2 9.0,-4.2 9.5,0.6" fill="none" '
+    'stroke="#c9a227" stroke-width="1.2" stroke-linecap="round" opacity="0.9"/>'
+    # eye and nostril
+    '<circle cx="-4.3" cy="-7.4" r="0.95" fill="#3b2412"/>'
+    '<circle cx="-9.3" cy="-2.4" r="0.55" fill="#3b2412" opacity="0.8"/>'
+    # plinth, same as the queen's so the set matches
     '<rect x="-8.2" y="11.2" width="16.4" height="3.4" rx="1.3" fill="#e8d3ab" '
     'stroke="#3b2412" stroke-width="1.7"/>'
     '<rect x="-11.4" y="14.2" width="22.8" height="4.6" rx="2" fill="#e0c79b" '
@@ -244,10 +294,11 @@ QUEEN = (
 svg = (
     '<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" '
     'viewBox="0 0 %d %d" role="img" '
-    'aria-label="Contribution graph: a wooden chess queen moves in straight chess lines '
-    'across his real contribution squares and captures them, from his lightest day to his heaviest">'
-    '<style>%s</style><rect width="%d" height="%d" rx="12" fill="%s"/>%s%s</svg>'
-) % (W, H, W, H, "".join(css), W, H, BG, "".join(rects), QUEEN)
+    'aria-label="Contribution graph: a golden chess knight moves in straight chess lines '
+    'across his real contribution squares and captures them, each take flaring in a gold '
+    'burst, from his lightest day to his heaviest">'
+    '<style>%s</style><rect width="%d" height="%d" rx="12" fill="%s"/>%s%s%s</svg>'
+) % (W, H, W, H, "".join(css), W, H, BG, "".join(rects), "".join(bursts), KNIGHT)
 
 os.makedirs(out, exist_ok=True)
 open(os.path.join(out, "github-chess-dark.svg"), "w", encoding="utf-8").write(svg)
