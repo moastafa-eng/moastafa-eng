@@ -63,7 +63,7 @@ BG = "#0d1117"
 GOLD = "#ffd76a"
 
 # the piece is drawn in its own units; the plinth bottom sits at y=18.8
-SCALE = 0.40          # body ~35 units tall -> ~14px, a touch over the 12px square
+SCALE = 1.02          # body ~35 units tall -> ~36px, three 12px squares tall
 PLINTH_BOTTOM = 18.8
 STEP, SIZE, PADX, PADY = 16, 12, 24, 30
 DY = SIZE / 2.0 - PLINTH_BOTTOM * SCALE   # keeps the base on the square's bottom edge
@@ -236,7 +236,7 @@ def burst_cell(c, r):
     b = pct(tt + dur)
     if b <= mid:
         b = round(mid + 0.01, 3)
-    peak = 2.7 if last else 2.1
+    peak = 3.6 if last else 2.8
     css.append(
         "@keyframes b%d_%d{0%%,%s%%{opacity:0;transform:scale(.3)}"
         "%s%%{opacity:1;transform:scale(1)}"
@@ -303,7 +303,7 @@ svg = (
     'across his real contribution squares and captures them, each take flaring in a gold '
     'burst, from his lightest day to his heaviest">'
     '<style>%s</style><rect width="%d" height="%d" rx="12" fill="%s"/>%s%s%s</svg>'
-) % (W, H, W, H, "".join(css), W, H, BG, "".join(rects), "".join(bursts), KNIGHT)
+) % (W, H, W, H, "".join(css), W, H, BG, "".join(rects), KNIGHT, "".join(bursts))
 
 os.makedirs(out, exist_ok=True)
 open(os.path.join(out, "github-chess-dark.svg"), "w", encoding="utf-8").write(svg)
