@@ -77,16 +77,16 @@ def build(theme):
             rects.append('<rect class="c%d_%d" x="%d" y="%d" width="%d" height="%d" rx="2" fill="%s"/>' % (c, r, x, y, SIZE, SIZE, pal[lvl]))
         else:
             rects.append('<rect x="%d" y="%d" width="%d" height="%d" rx="2" fill="%s"/>' % (x, y, SIZE, SIZE, pal[0]))
-    knight = ('<g transform="translate(-14 -14) scale(0.74)">'
+    knight = ('<g transform="translate(-18 -18) scale(0.9)">'
               '<path d="M10 35 L30 35 L29 30 C29 24 31 20 28 14 L23 7 L23 4 L19 8 L11 15 L11 19 L16 21 L21 17 L20 22 C14 26 12 30 10 35 Z" fill="#f6e7c6" stroke="#3b2412" stroke-width="1.6" stroke-linejoin="round"/>'
               '<circle cx="19" cy="13" r="1.5" fill="#3b2412"/>'
               '<rect x="9" y="35" width="22" height="4" rx="2" fill="#c9a26b" stroke="#3b2412" stroke-width="1.3"/></g>')
     svg = ('<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" viewBox="0 0 %d %d" role="img" '
            'aria-label="Contribution graph: a wooden chess knight moves across the real contribution squares and hides them">'
-           '<style>%s</style>%s<g class="k">%s</g></svg>') % (W, H, W, H, "".join(css), "".join(rects), knight)
+           '<style>%s</style><rect width="%d" height="%d" rx="12" fill="#0d1117"/>%s<g class="k">%s</g></svg>') % (W, H, W, H, "".join(css), W, H, "".join(rects), knight)
     return svg
 
 os.makedirs(out, exist_ok=True)
-for t, name in (("dark", "github-chess-dark.svg"), ("light", "github-chess.svg")):
+for t, name in (("dark", "github-chess-dark.svg"),):
     open(os.path.join(out, name), "w", encoding="utf-8").write(build(t))
 print("cells", len(cells), "cols", ncols, "lit", sum(1 for v in cells.values() if v[1] > 0), "dur", round(dur, 1))
