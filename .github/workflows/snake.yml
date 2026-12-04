@@ -16,6 +16,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
       - name: Generate snake animation
         uses: Platane/snk/svg-only@v3
         with:
@@ -23,6 +26,9 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Generate chess knight animation
+        run: python3 scripts/chess_eater.py "${{ github.repository_owner }}" dist
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
