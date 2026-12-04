@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="390" height="195" viewBox="0 0 390 195" role="img" aria-label="Languages I use, C# first, then SQL, C++, JavaScript, HTML and CSS. Hand-picked list, not a measurement.">
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="207" viewBox="0 0 390 207" role="img" aria-label="Languages I use, C# first, then SQL, C++, JavaScript, HTML and CSS. Hand-picked list, not a measurement.">
+<g transform="translate(0 6)">
 <rect x="1" y="1" width="388" height="193" rx="6" fill="#1a1b27" stroke="#3d59a1" stroke-opacity="0.6"/>
 <text x="22" y="34" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="700" font-size="17" fill="#70a5fd">Languages I Use</text>
 <text x="22" y="66" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="700" font-size="13" fill="#e6edf3">C#</text>
@@ -13,4 +14,5 @@
 <rect x="110" y="152" width="220" height="12" rx="6" fill="#21262d"/>
 <rect x="110" y="152" width="0" height="12" rx="6" fill="#E34F26"><animate attributeName="width" values="0;66;66;0" keyTimes="0;0.12;0.9;1" dur="10s" begin="1.0s" repeatCount="indefinite"/></rect>
 <text x="22" y="183" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#7f849c">Hand-picked list, not a measurement. C# is my main language.</text>
+</g>
 </svg>
