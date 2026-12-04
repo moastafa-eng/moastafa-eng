@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="390" height="195" viewBox="0 0 390 195" role="img" aria-label="Languages I use, C# first, then SQL, C++, JavaScript, HTML and CSS. Hand-picked list, not a measurement.">
 <rect x="1" y="1" width="388" height="193" rx="6" fill="#1a1b27" stroke="#3d59a1" stroke-opacity="0.6"/>
 <text x="22" y="34" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="700" font-size="17" fill="#70a5fd">Languages I Use</text>
-<text x="22" y="72" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="700" font-size="13" fill="#e6edf3">C#</text>
-<rect x="110" y="62" width="220" height="12" rx="6" fill="#21262d"/>
-<rect x="110" y="62" width="0" height="12" rx="6" fill="#9b4f96"><animate attributeName="width" values="0;211;211;0" keyTimes="0;0.12;0.9;1" dur="10s" begin="0.0s" repeatCount="indefinite"/></rect><text x="22" y="98" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="13" fill="#e6edf3">SQL</text>
-<rect x="110" y="88" width="220" height="12" rx="6" fill="#21262d"/>
-<rect x="110" y="88" width="0" height="12" rx="6" fill="#4479A1"><animate attributeName="width" values="0;154;154;0" keyTimes="0;0.12;0.9;1" dur="10s" begin="0.25s" repeatCount="indefinite"/></rect><text x="22" y="124" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="13" fill="#e6edf3">C++</text>
-<rect x="110" y="114" width="220" height="12" rx="6" fill="#21262d"/>
-<rect x="110" y="114" width="0" height="12" rx="6" fill="#00599C"><animate attributeName="width" values="0;110;110;0" keyTimes="0;0.12;0.9;1" dur="10s" begin="0.5s" repeatCount="indefinite"/></rect><text x="22" y="150" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="13" fill="#e6edf3">JavaScript</text>
-<rect x="110" y="140" width="220" height="12" rx="6" fill="#21262d"/>
-<rect x="110" y="140" width="0" height="12" rx="6" fill="#F7DF1E"><animate attributeName="width" values="0;77;77;0" keyTimes="0;0.12;0.9;1" dur="10s" begin="0.75s" repeatCount="indefinite"/></rect><text x="22" y="176" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="13" fill="#e6edf3">HTML / CSS</text>
-<rect x="110" y="166" width="220" height="12" rx="6" fill="#21262d"/>
-<rect x="110" y="166" width="0" height="12" rx="6" fill="#E34F26"><animate attributeName="width" values="0;66;66;0" keyTimes="0;0.12;0.9;1" dur="10s" begin="1.0s" repeatCount="indefinite"/></rect>
-<text x="22" y="186" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#7f849c">Hand-picked list, bar length shows how central each is to my work, not a measurement.</text>
+<text x="22" y="66" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="700" font-size="13" fill="#e6edf3">C#</text>
+<rect x="110" y="56" width="220" height="12" rx="6" fill="#21262d"/>
+<rect x="110" y="56" width="0" height="12" rx="6" fill="#9b4f96"><animate attributeName="width" values="0;211;211;0" keyTimes="0;0.12;0.9;1" dur="10s" begin="0.0s" repeatCount="indefinite"/></rect><text x="22" y="90" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="13" fill="#e6edf3">SQL</text>
+<rect x="110" y="80" width="220" height="12" rx="6" fill="#21262d"/>
+<rect x="110" y="80" width="0" height="12" rx="6" fill="#4479A1"><animate attributeName="width" values="0;154;154;0" keyTimes="0;0.12;0.9;1" dur="10s" begin="0.25s" repeatCount="indefinite"/></rect><text x="22" y="114" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="13" fill="#e6edf3">C++</text>
+<rect x="110" y="104" width="220" height="12" rx="6" fill="#21262d"/>
+<rect x="110" y="104" width="0" height="12" rx="6" fill="#00599C"><animate attributeName="width" values="0;110;110;0" keyTimes="0;0.12;0.9;1" dur="10s" begin="0.5s" repeatCount="indefinite"/></rect><text x="22" y="138" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="13" fill="#e6edf3">JavaScript</text>
+<rect x="110" y="128" width="220" height="12" rx="6" fill="#21262d"/>
+<rect x="110" y="128" width="0" height="12" rx="6" fill="#F7DF1E"><animate attributeName="width" values="0;77;77;0" keyTimes="0;0.12;0.9;1" dur="10s" begin="0.75s" repeatCount="indefinite"/></rect><text x="22" y="162" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="600" font-size="13" fill="#e6edf3">HTML / CSS</text>
+<rect x="110" y="152" width="220" height="12" rx="6" fill="#21262d"/>
+<rect x="110" y="152" width="0" height="12" rx="6" fill="#E34F26"><animate attributeName="width" values="0;66;66;0" keyTimes="0;0.12;0.9;1" dur="10s" begin="1.0s" repeatCount="indefinite"/></rect>
+<text x="22" y="183" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="10" fill="#7f849c">Hand-picked list, not a measurement. C# is my main language.</text>
 </svg>
