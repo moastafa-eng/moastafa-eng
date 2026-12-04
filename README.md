@@ -114,11 +114,7 @@
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/output/github-chess-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/output/github-chess.svg" />
-  <img width="100%" alt="Contribution graph where a wooden chess knight moves across the squares and hides them" src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/output/github-chess-dark.svg" />
-</picture>
+<img width="100%" alt="Contribution graph where a wooden chess knight moves across the squares and hides them" src="https://raw.githubusercontent.com/moastafa-eng/moastafa-eng/output/github-chess-dark.svg" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f3a8a,100:512bd4&height=110&section=footer" width="100%" alt="" />
 
