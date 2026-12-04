@@ -213,7 +213,7 @@ for (c, r) in sorted(cells, key=lambda k: (k[0], k[1])):
 
 # ---- the queen ------------------------------------------------------------
 QUEEN = (
-    '<g class="q" style="filter:drop-shadow(0 0 3px rgba(255,215,106,0.75))" transform="translate(0,-12) scale(0.9)">'
+    '<g class="q" style="filter:drop-shadow(0 0 3px rgba(255,215,106,0.75))" transform="translate(0,-3.5) scale(0.45)">'
     '<ellipse cx="0" cy="17.4" rx="12" ry="2.8" fill="#000" opacity="0.5"/>'
     # crown: five spikes with balls on the tips
     '<path d="M-9.6,-9.0 L-11.6,-14.6 L-6.9,-11.2 L-4.7,-15.8 L-2.3,-11.2 L0,-16.6 '
